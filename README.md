@@ -22,11 +22,13 @@ Backend Software Engineer from Brazil with 5+ years of experience specializing i
 
 ✨ Comfortable working in agile teams and collaborating across different areas of product and engineering.
 
-🤖 Experience using AI-assisted development tools such as Cursor AI to improve productivity, code navigation, and modern engineering workflows.
+🤖 Experience using AI-assisted development tools such as Cursor AI, Claude Code to improve productivity, code navigation, and modern engineering workflows.
+
+🧠 Passionate about AI-assisted software development and AI Engineering, with professional experience using Cursor and hands-on experience with Claude Code, OpenAI Codex, OpenAI API, and custom MCP servers in personal projects. Exploring Prompt Engineering, Context Engineering, Spec-Driven Development, AGENTS.md, reusable skills, and agentic workflows to improve software quality, engineering productivity, and development practices.
 
 📚 Constantly learning and improving software architecture, cloud, and backend scalability practices.
 
-☕ Interested in building products related to travel, financial services, coffee experiences, and digital content platforms.
+☕ Interested in building products related to books and reading, digital content platforms, mental health and well-being, and coffee experiences.
 
 🔮 **Fun fact:** Backend developer by profession, Middle-earth traveler by hobby! 🧙‍♀️
 
